@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+
+# Jupyter notebooks
+.ipynb_checkpoints
+
+# Data / plots / reports (generated)
+data/*.csv
+data/*.h5
+data/*.hdf5
+plots/*.png
+plots/*.pdf
+plots/*.jpg
+reports/*.pdf
+reports/*.docx
+
+# Model artifacts
+*.tflite
+*.h5
+*.keras
+*.pkl
+*.npz
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
